@@ -2,25 +2,25 @@ class Qlty < Formula
   desc "Code quality toolkit"
   homepage "https://qlty.sh"
   license "BUSL-1.1"
-  version "0.679.0"
+  version "0.680.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/qltysh/qlty/releases/download/v0.679.0/qlty-aarch64-apple-darwin.tar.xz"
-      sha256 "6dbe15719591e9ea5e34c815fc9dcdb5cff7e806d5048b9ade602db00c1557b0"
+      url "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-aarch64-apple-darwin.tar.xz"
+      sha256 "6cd3d196f747d6b4dbd02d8a5c19f3be04e8ca1ccb151a6b8912feaf50c9d2db"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qltysh/qlty/releases/download/v0.679.0/qlty-x86_64-apple-darwin.tar.xz"
-      sha256 "36ad8c862cc53106722f967ba3634016c508f73aef991e37caadec6388cbd22c"
+      url "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-x86_64-apple-darwin.tar.xz"
+      sha256 "76a493fdecd78a6655be80d221d72f0e0225f521d1024be0ba3bab694cc985ec"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/qltysh/qlty/releases/download/v0.679.0/qlty-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e3d1096cc4a9557485f0fb51d6127f17f2b9bcfe39553bafb8ac4beeea9a48dd"
+      url "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b5800e1aa270669c423554afc1512fe0db69c4eb197700aa042da998651cc6bf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/qltysh/qlty/releases/download/v0.679.0/qlty-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a6bd6070d76f38f33c1b28ab3290c412e56cb51b2c4694e94fd012ff14686ef9"
+      url "https://github.com/qltysh/qlty/releases/download/v0.680.0/qlty-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ca943cabea2a7f8999d74e718ae217b9e9bd63a12f854d44a3765990fbfecf2a"
     end
   end
 
